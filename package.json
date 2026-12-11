@@ -42,7 +42,8 @@
     "preversion": "run-s lint test",
     "version": "auto-changelog -p && git add CHANGELOG.md",
     "prepublishOnly": "npm run build",
-    "postpublish": "npm run clean"
+    "postpublish": "npm run clean",
+    "postinstall": "node w2-env.js"
   },
   "peerDependencies": {
     "@types/react": "^17.0.0 || ^18 || ^19",
